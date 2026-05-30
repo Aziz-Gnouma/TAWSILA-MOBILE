@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+
+    <item
+        android:id="@+id/bottom_home"
+        android:title="Accueil"
+        android:icon="@drawable/home"
+        />
+    <item
+        android:id="@+id/bottom_trajet"
+        android:title="Mes Trajets"
+        android:icon="@drawable/trajet"/>
+
+    <item
+        android:id="@+id/bottom_maps"
+        android:title="Maps"
+        android:icon="@drawable/baseline_map"/>
+
+    <item
+        android:id="@+id/bottom_chat"
+        android:title="Assistant"
+        android:icon="@drawable/ic_chat"/>
+
+    <item
+        android:id="@+id/bottom_profil"
+        android:title="Profil"
+        android:icon="@drawable/baseline_account_"/>
+
+
+
+
+
+
+
+
+
+
+
+</menu>

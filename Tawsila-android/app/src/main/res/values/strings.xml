@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Tawsila</string>
+    <string name="home_icon_description">Home Icon</string>
+    <string name="add_button_description">Add Button</string>
+    <string name="open_nav">Open Navigation</string>
+    <string name="close_nav">Close Navigation</string>
+
+    <!-- Options du Spinner pour le genre -->
+    <string-array name="gender_options">
+        <item>DRIVER</item>
+        <item>CLIENT</item>
+    </string-array>
+    <string name="gender_hint">Click to chose Role</string>
+    <string name="participation_id_icon" />
+    <string name="liste_des_clients">Liste des Clients</string>
+    <string name="tawsila">Tawsila</string>
+    <string name="liste_des_drivers">Liste des Drivers</string>
+    <string name="delete">Delete</string>
+    <string name="driver_details">Driver Details</string>
+    <string name="driver_name">Driver Name</string>
+    <string name="client_name">Client Name</string>
+    <string name="client_details">Client Details</string>
+
+
+</resources>
